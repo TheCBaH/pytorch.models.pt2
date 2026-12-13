@@ -858,10 +858,10 @@ index 9f08c39f..883ff5f7 100644
  
  
 diff --git a/samples/end_to_end/imagenet/pyproject.toml b/samples/end_to_end/imagenet/pyproject.toml
-index 834201d6..c8c3040f 100644
+index a02dc57a..c8c3040f 100644
 --- a/samples/end_to_end/imagenet/pyproject.toml
 +++ b/samples/end_to_end/imagenet/pyproject.toml
-@@ -1,19 +1,19 @@
+@@ -1,23 +1,19 @@
  [project]
  name = "imagenet-e2e-sample"
  version = "0.1.0"
@@ -872,11 +872,15 @@ index 834201d6..c8c3040f 100644
  dependencies = [
 -    "ai-edge-litert>=2.1.2",
 -    "ai-edge-quantizer>=0.4.2",
+-    "datasets>=2.19.0",
+-    "evaluate>=0.4.2",
 -    "litert-torch>=0.8.0",
      "numpy>=2.2.6",
      "pillow>=12.0.0",
 -    "torch>=2.8.0",
 -    "torchvision==0.24.0",
+-    "tqdm>=4.66.0",
+-    "transformers>=4.40.0",
 +    "torch>=2.12.0",
 +    "torchvision==0.27.0",
  ]
@@ -887,7 +891,7 @@ index 834201d6..c8c3040f 100644
  [tool.uv.sources]
  torch = { index = "pytorch" }
  torchvision = { index = "pytorch" }
-@@ -22,4 +22,4 @@ torchvision = { index = "pytorch" }
+@@ -26,4 +22,4 @@ torchvision = { index = "pytorch" }
  [[tool.uv.index]]
  name = "pytorch"
  url = "https://download.pytorch.org/whl/cpu"
